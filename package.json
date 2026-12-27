@@ -1,0 +1,17 @@
+{
+  "name": "sic-escrow-claude-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Claude Agent SDK integration for SIC USDC escrow: safe-by-default poster and worker agents plus a local Anvil demo.",
+  "license": "MIT",
+  "scripts": {
+    "demo": "bash ./run_demo.sh",
+    "demo:dry": "node ./src/demo.mjs --dry-run"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "0.3.358",
+    "@modelcontextprotocol/sdk": "^1.24.0",
+    "viem": "^2.38.0"
+  }
+}
